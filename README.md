@@ -19,7 +19,7 @@ A lightweight, fast, signature-based malware scanner written in pure Python. It 
 
 ### Installation
 ```bash
-git clone https://github.com
+git clone https://github.com/GM4saken/py-hash-scanner.git
 cd py-hash-scanner
 ```
 
